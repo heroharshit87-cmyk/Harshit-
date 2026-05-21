@@ -1,0 +1,7 @@
+{
+  "name": "Remix: SARA - AI Voice Assistant",
+  "description": "A sassy, witty, and intelligent Indian female AI voice assistant named SARA, created by Harshit.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
